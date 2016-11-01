@@ -14,7 +14,7 @@ This calendar SSRS report supports dozens of features such as:
 * Configurable start of the week: Monday or Sunday
 * Add your own photo with a short description
 
-The report embedded data source may need a reconfiguration to run the report. Try the report with the "Windows integrated security".
+The report embedded data source may need a reconfiguration to run the report. Try to run the report with the "Windows integrated security" settings.
 
 Please visit my website http://readNtry.com/blog/calendar for more details about the calendar customization. Send me a note -- I would appreciate your feedback. Thanks!
 

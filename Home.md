@@ -5,3 +5,16 @@ This simple wall calendar can help to plan your events and mark your activity. T
 ![SSRS Calendar](http://readNtry.com/ssrs_calendar_github.jpg)
 
 The report runs on Microsoft SQL Server Reporting Services (SSRS). It works with SSRS 2008 or later. By analyzing the source code of that SSRS report you may learn a trick or two.
+
+This calendar SSRS report supports dozens of features such as:
+* 10 languages
+* Highlighting weekends
+* Show week number
+* Customizing title
+* Configurable start of the week: Monday or Sunday
+* Add your own photo with a short description
+
+Please visit my website http://readNtry.com/blog/calendar for more details about the calendar customization.
+
+Thank you,
+Roman

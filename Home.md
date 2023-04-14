@@ -16,6 +16,6 @@ This calendar SSRS report supports dozens of features such as:
 
 The report embedded data source may need a reconfiguration to run the report. Try to run the report with the "Windows integrated security" settings.
 
-Please visit my website http://readNtry.com/blog/calendar for more details about the calendar customization. Send me a note -- I would appreciate your feedback. Thanks!
+Send me a note -- I would appreciate your feedback. Thanks!
 
 Roman
